@@ -1,0 +1,220 @@
+{
+  "version": "6.0",
+  "nxVersion": "22.0.2",
+  "pathMappings": {},
+  "nxJsonPlugins": [
+    {
+      "name": "@nx/js/typescript",
+      "options": {
+        "typecheck": {
+          "targetName": "typecheck"
+        },
+        "build": {
+          "targetName": "build",
+          "configName": "tsconfig.lib.json",
+          "buildDepsName": "build-deps",
+          "watchDepsName": "watch-deps"
+        }
+      }
+    },
+    {
+      "name": "@nx/webpack/plugin",
+      "options": {
+        "buildTargetName": "build",
+        "serveTargetName": "serve",
+        "previewTargetName": "preview",
+        "buildDepsTargetName": "build-deps",
+        "watchDepsTargetName": "watch-deps",
+        "serveStaticTargetName": "serve-static"
+      }
+    }
+  ],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".gitignore",
+        "hash": "14265744804363998618"
+      },
+      {
+        "file": ".prettierignore",
+        "hash": "14688272390704683536"
+      },
+      {
+        "file": ".prettierrc",
+        "hash": "16267754514737964994"
+      },
+      {
+        "file": ".vscode/extensions.json",
+        "hash": "4134969992917317260"
+      },
+      {
+        "file": ".vscode/launch.json",
+        "hash": "8922965955342351942"
+      },
+      {
+        "file": "README.md",
+        "hash": "6895957345498073445"
+      },
+      {
+        "file": "nx.json",
+        "hash": "4230547045165384214"
+      },
+      {
+        "file": "package.json",
+        "hash": "4863774804721678118"
+      },
+      {
+        "file": "pnpm-lock.yaml",
+        "hash": "11084725116549625780"
+      },
+      {
+        "file": "pnpm-workspace.yaml",
+        "hash": "6820106938215623083"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "13041354870596202676"
+      },
+      {
+        "file": "tsconfig.json",
+        "hash": "5637221171340400770"
+      }
+    ],
+    "projectFileMap": {
+      "@org/example-app-e2e": [
+        {
+          "file": "apps/example-app-e2e/.spec.swcrc",
+          "hash": "18201067170784284381"
+        },
+        {
+          "file": "apps/example-app-e2e/jest.config.ts",
+          "hash": "13415699585991334053"
+        },
+        {
+          "file": "apps/example-app-e2e/package.json",
+          "hash": "18379901101654697392"
+        },
+        {
+          "file": "apps/example-app-e2e/src/example-app/example-app.spec.ts",
+          "hash": "110394728024017389",
+          "deps": [
+            "npm:axios"
+          ]
+        },
+        {
+          "file": "apps/example-app-e2e/src/support/global-setup.ts",
+          "hash": "10817858795115919263",
+          "deps": [
+            "npm:@nx/node"
+          ]
+        },
+        {
+          "file": "apps/example-app-e2e/src/support/global-teardown.ts",
+          "hash": "14210317125869451873",
+          "deps": [
+            "npm:@nx/node"
+          ]
+        },
+        {
+          "file": "apps/example-app-e2e/src/support/test-setup.ts",
+          "hash": "15521797170623961900",
+          "deps": [
+            "npm:axios"
+          ]
+        },
+        {
+          "file": "apps/example-app-e2e/tsconfig.json",
+          "hash": "4742900497777720385"
+        }
+      ],
+      "@org/example-lib": [
+        {
+          "file": "libs/example-lib/README.md",
+          "hash": "8910856923875318922"
+        },
+        {
+          "file": "libs/example-lib/package.json",
+          "hash": "7642645839269941980",
+          "deps": [
+            "npm:tslib"
+          ]
+        },
+        {
+          "file": "libs/example-lib/src/index.ts",
+          "hash": "9748026528090683432"
+        },
+        {
+          "file": "libs/example-lib/src/lib/example-lib.ts",
+          "hash": "9658156856950644812"
+        },
+        {
+          "file": "libs/example-lib/tsconfig.json",
+          "hash": "15856989918287211863"
+        },
+        {
+          "file": "libs/example-lib/tsconfig.lib.json",
+          "hash": "3009927614265213731"
+        }
+      ],
+      "@org/example-app": [
+        {
+          "file": "apps/example-app/package.json",
+          "hash": "4272239918674435896",
+          "deps": [
+            "@org/example-lib"
+          ]
+        },
+        {
+          "file": "apps/example-app/src/app/app.controller.ts",
+          "hash": "15276891910009544695",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/example-app/src/app/app.module.ts",
+          "hash": "11673476679848632172",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/example-app/src/app/app.service.ts",
+          "hash": "17018190491592935895",
+          "deps": [
+            "npm:@nestjs/common",
+            "@org/example-lib"
+          ]
+        },
+        {
+          "file": "apps/example-app/src/assets/.gitkeep",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/example-app/src/main.ts",
+          "hash": "150780270862474464",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/core"
+          ]
+        },
+        {
+          "file": "apps/example-app/tsconfig.app.json",
+          "hash": "15978130393681117622"
+        },
+        {
+          "file": "apps/example-app/tsconfig.json",
+          "hash": "18164794018585642639"
+        },
+        {
+          "file": "apps/example-app/webpack.config.js",
+          "hash": "16833123459004484799",
+          "deps": [
+            "npm:@nx/webpack"
+          ]
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "8098650100916062646"
+}

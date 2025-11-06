@@ -1,0 +1,4 @@
+> nx run @org/example-app:copy-workspace-modules
+
+Copying Workspace Modules to Build Directory...
+Success!

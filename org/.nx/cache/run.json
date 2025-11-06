@@ -1,0 +1,65 @@
+{
+  "run": {
+    "command": "nx prune example-app",
+    "startTime": "2025-11-06T19:57:36.717Z",
+    "endTime": "2025-11-06T19:57:36.962Z",
+    "inner": false
+  },
+  "tasks": [
+    {
+      "taskId": "@org/example-lib:build",
+      "target": "build",
+      "projectName": "@org/example-lib",
+      "hash": "1302883348650738261",
+      "startTime": "2025-11-06T19:57:36.760Z",
+      "endTime": "2025-11-06T19:57:36.762Z",
+      "params": "",
+      "cacheStatus": "local-cache-hit",
+      "status": 0
+    },
+    {
+      "taskId": "@org/example-app:build",
+      "target": "build",
+      "projectName": "@org/example-app",
+      "hash": "14876634730679636344",
+      "startTime": "2025-11-06T19:57:36.767Z",
+      "endTime": "2025-11-06T19:57:36.770Z",
+      "params": "",
+      "cacheStatus": "local-cache-hit",
+      "status": 0
+    },
+    {
+      "taskId": "@org/example-app:copy-workspace-modules",
+      "target": "copy-workspace-modules",
+      "projectName": "@org/example-app",
+      "hash": "4528391047662538621",
+      "startTime": "2025-11-06T19:57:36.774Z",
+      "endTime": "2025-11-06T19:57:36.940Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "@org/example-app:prune-lockfile",
+      "target": "prune-lockfile",
+      "projectName": "@org/example-app",
+      "hash": "7282850672361177991",
+      "startTime": "2025-11-06T19:57:36.774Z",
+      "endTime": "2025-11-06T19:57:36.959Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "@org/example-app:prune",
+      "target": "prune",
+      "projectName": "@org/example-app",
+      "hash": "3758695186287299129",
+      "startTime": "2025-11-06T19:57:36.961Z",
+      "endTime": "2025-11-06T19:57:36.961Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    }
+  ]
+}

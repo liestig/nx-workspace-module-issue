@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "files": [],
+  "include": [],
+  "references": [
+    {
+      "path": "../../libs/example-lib"
+    },
+    {
+      "path": "./tsconfig.app.json"
+    }
+  ]
+}

@@ -1,0 +1,1260 @@
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.028Z - Started listening on: /private/var/folders/22/ddblgm993xj5bqqykxvdb6pc0000gn/T/063e778514f4a29bdbd3/d.sock
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.031Z - [WATCHER]: Subscribed to changes within: /Users/liestiguercha/Documents/nx-workspace-module-issue/org (native)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.032Z - Established a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.032Z - Established a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.033Z - Closed a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.033Z - [REQUEST]: Client Request for Project Graph Received
+Time for 'plugin worker 56145 code loading' 2.8619590000000006
+Time for 'plugin worker 56142 code loading' 3.0105830000000022
+Time for 'plugin worker 56143 code loading' 2.5087909999999987
+Time for 'plugin worker 56144 code loading' 2.1887089999999993
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.091Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.145Z - Time taken for 'Load Nx Plugin: /Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/plugins/project-json/build-nodes/project-json' 110.80687499999999ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.145Z - Time taken for 'Load Nx Plugin: /Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/plugins/package-json' 111.15154199999999ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.157Z - Time taken for 'loadDefaultNxPlugins' 123.139208ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.325Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.325Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.325Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.326Z - No files changed, but no in-memory cached project graph found. Recomputing it...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.328Z - Time taken for 'loadSpecifiedNxPlugins' 291.358083ms
+Time for 'nx/core/project-json:createNodes' 0.09662499999996044
+Time for 'nx/core/package-json:createNodes' 2.847041000000047
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 11.040583000000026
+Time for '@nx/js/typescript:createNodes' 85.99799999999999
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.423Z - Time taken for 'build-project-configs' 87.88329099999999ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.423Z - Time taken for '@nx/js/typescript:createDependencies' 1.2679580000000215ms
+Time for 'build typescript dependencies' 0.07687499999997272
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.427Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.428Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.428Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.429Z - Time taken for 'total for creating and serializing project graph' 395.540625ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.431Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.431Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 395. Response time: 3.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:33.432Z - Closed a connection. Number of open connections: 0
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:44.247Z - [WATCHER]: _tmp_56189_1eca33b9bb9ed5218ee63a6c0068f8a4 was deleted
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:44.248Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:44.349Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:44.349Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:44.349Z - [REQUEST]: _tmp_56189_1eca33b9bb9ed5218ee63a6c0068f8a4
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:44.350Z - Time taken for 'hash changed files from watcher' 0.033083000000260654ms
+Time for 'nx/core/project-json:createNodes' 0.07862500000010186
+Time for 'nx/core/package-json:createNodes' 0.6493330000012065
+Time for '@nx/js/typescript:createNodes' 1.467583999999988
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.2929999999996653
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:44.358Z - Time taken for 'build-project-configs' 5.991124999998647ms
+Time for 'build typescript dependencies' 0.019707999999809545
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:44.359Z - Time taken for '@nx/js/typescript:createDependencies' 2.2105830000000424ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:44.360Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:44.360Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:44.360Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:40:44.360Z - Time taken for 'total execution time for createProjectGraph()' 3.6248340000001917ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:11.088Z - [WATCHER]: package.json was modified
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:11.088Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:11.291Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:11.291Z - [REQUEST]: package.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:11.291Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:11.292Z - Time taken for 'hash changed files from watcher' 0.10070899999846006ms
+Time for 'nx/core/project-json:createNodes' 0.7110830000019632
+Time for 'nx/core/package-json:createNodes' 7.557082999999693
+Time for '@nx/js/typescript:createNodes' 7.8041250000023865
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 9.93641700000444
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:11.307Z - Time taken for 'build-project-configs' 14.348875000003318ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:11.309Z - Time taken for '@nx/js/typescript:createDependencies' 2.2928329999995185ms
+Time for 'build typescript dependencies' 0.019541000001481734
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:11.310Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:11.310Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:11.310Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:11.310Z - Time taken for 'total execution time for createProjectGraph()' 3.9089999999996508ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:13.002Z - [WATCHER]: _tmp_56250_99b4647d514c4e91d884a040c2969ce9 was deleted
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:13.002Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:13.403Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:13.404Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:13.404Z - [REQUEST]: _tmp_56250_99b4647d514c4e91d884a040c2969ce9
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:13.405Z - Time taken for 'hash changed files from watcher' 0.030584000000089873ms
+Time for 'nx/core/project-json:createNodes' 0.05995899999834364
+Time for 'nx/core/package-json:createNodes' 0.6394999999974971
+Time for '@nx/js/typescript:createNodes' 1.2105419999934384
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 0.9913749999977881
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:13.408Z - Time taken for 'build-project-configs' 2.612457999995968ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:13.409Z - Time taken for '@nx/js/typescript:createDependencies' 1.6420839999991586ms
+Time for 'build typescript dependencies' 0.008999999998195563
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:13.412Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:13.412Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:13.412Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:13.412Z - Time taken for 'total execution time for createProjectGraph()' 4.454458000000159ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:30.427Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:30.428Z - [WATCHER]: Stopping the watcher for /Users/liestiguercha/Documents/nx-workspace-module-issue/org (sources)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:30.428Z - [WATCHER]: Stopping the watcher for /Users/liestiguercha/Documents/nx-workspace-module-issue/org (outputs)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:30.428Z - Server stopped because: "LOCK_FILES_CHANGED"
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.449Z - Started listening on: /private/var/folders/22/ddblgm993xj5bqqykxvdb6pc0000gn/T/063e778514f4a29bdbd3/d.sock
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.450Z - [WATCHER]: Subscribed to changes within: /Users/liestiguercha/Documents/nx-workspace-module-issue/org (native)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.457Z - Established a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.458Z - Established a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.458Z - Closed a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.459Z - [REQUEST]: Client Request for Project Graph Received
+Time for 'plugin worker 56305 code loading' 1.9301670000000009
+Time for 'plugin worker 56306 code loading' 1.9247080000000008
+Time for 'plugin worker 56307 code loading' 1.907292
+Time for 'plugin worker 56304 code loading' 2.4685419999999993
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.511Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.563Z - Time taken for 'Load Nx Plugin: /Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/plugins/project-json/build-nodes/project-json' 103.74275ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.565Z - Time taken for 'Load Nx Plugin: /Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/plugins/package-json' 105.663125ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.577Z - Time taken for 'loadDefaultNxPlugins' 117.26ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.750Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.750Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.750Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.750Z - No files changed, but no in-memory cached project graph found. Recomputing it...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.752Z - Time taken for 'loadSpecifiedNxPlugins' 290.602208ms
+Time for 'nx/core/project-json:createNodes' 0.11054200000000947
+Time for '@nx/js/typescript:createNodes' 1.875
+Time for 'nx/core/package-json:createNodes' 2.8590829999999983
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 16.37366700000001
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.782Z - Time taken for 'build-project-configs' 21.62454200000002ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.783Z - Time taken for '@nx/js/typescript:createDependencies' 1.99675000000002ms
+Time for 'build typescript dependencies' 0.05416600000000926
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.788Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.791Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.791Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.791Z - Time taken for 'total for creating and serializing project graph' 332.093958ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.792Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:43.792Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 332. Response time: 1.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:41:53.272Z - Closed a connection. Number of open connections: 0
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:01.685Z - Established a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:01.686Z - Closed a connection. Number of open connections: 0
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:01.686Z - Established a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:01.687Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:01.687Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:01.689Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:01.689Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:01.690Z - Time taken for 'total for creating and serializing project graph' 2.114583999999013ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:01.691Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:01.691Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 2. Response time: 2.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.327Z - Established a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.327Z - Established a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.328Z - Closed a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.328Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.328Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.330Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.330Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.330Z - Time taken for 'total for creating and serializing project graph' 1.8419580000045244ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.331Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.331Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 2. Response time: 1.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.334Z - [REQUEST]: Responding to the client. handleMultiGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.334Z - Done responding to the client handleMultiGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.334Z - Handled json message MULTI_GLOB. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.470Z - [REQUEST]: Responding to the client. handleGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.470Z - Done responding to the client handleGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.470Z - Handled json message GLOB. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.471Z - [REQUEST]: Responding to the client. handleGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.471Z - Done responding to the client handleGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.471Z - Handled json message GLOB. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.714Z - [WATCHER]: 18 file(s) created or restored, 4 file(s) modified, 0 file(s) deleted
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:42:33.714Z - [WATCHER]: Processing file changes in outputs
+Time for 'nx/core/project-json:createNodes' 0.08295799999905284
+Time for 'nx/core/package-json:createNodes' 0.9465830000044662
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.794499999996333
+Unable to find local plugin [] Map(0) {}
+/Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/project-graph/plugins/resolve-plugin.js:121
+    throw new Error('Unable to resolve local plugin with import path ' + importPath);
+          ^
+
+Error: Unable to resolve local plugin with import path @nx/webpack/plugin
+    at findNxProjectForImportPath (/Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/project-graph/plugins/resolve-plugin.js:121:11)
+    at lookupLocalPlugin (/Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/project-graph/plugins/resolve-plugin.js:81:27)
+    at resolveLocalNxPlugin (/Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/project-graph/plugins/resolve-plugin.js:44:12)
+    at getPluginPathAndName (/Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/project-graph/plugins/resolve-plugin.js:58:28)
+    at resolveNxPlugin (/Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/project-graph/plugins/resolve-plugin.js:27:62)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async loadRemoteNxPlugin (/Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/project-graph/plugins/isolation/plugin-pool.js:34:62)
+    at async /Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/project-graph/plugins/get-plugins.js:119:52
+    at async Promise.all (index 1)
+    at async loadSpecifiedNxPlugins (/Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/project-graph/plugins/get-plugins.js:116:9)
+
+Node.js v25.1.0
+Time for 'plugin worker 56408 code loading' 2.4146670000000015
+The plugin worker is exiting as it was not connected to within 5 seconds.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.197Z - Started listening on: /private/var/folders/22/ddblgm993xj5bqqykxvdb6pc0000gn/T/063e778514f4a29bdbd3/d.sock
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.200Z - [WATCHER]: Subscribed to changes within: /Users/liestiguercha/Documents/nx-workspace-module-issue/org (native)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.208Z - Established a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.208Z - Established a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.209Z - Closed a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.209Z - [REQUEST]: Client Request for Project Graph Received
+Time for 'plugin worker 56499 code loading' 1.918666
+Time for 'plugin worker 56502 code loading' 1.967792000000001
+Time for 'plugin worker 56503 code loading' 1.8772079999999995
+Time for 'plugin worker 56500 code loading' 2.1390829999999994
+Time for 'plugin worker 56501 code loading' 2.153333
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.260Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.317Z - Time taken for 'Load Nx Plugin: /Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/plugins/project-json/build-nodes/project-json' 105.83749999999999ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.318Z - Time taken for 'Load Nx Plugin: /Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/plugins/package-json' 107.9135ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.332Z - Time taken for 'loadDefaultNxPlugins' 121.12008399999999ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.517Z - Time taken for 'Load Nx Plugin: @nx/js/typescript' 306.830958ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.653Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.653Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.653Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.654Z - No files changed, but no in-memory cached project graph found. Recomputing it...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.657Z - Time taken for 'loadSpecifiedNxPlugins' 443.227167ms
+Time for 'nx/core/project-json:createNodes' 0.12308300000000827
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.661Z - Established a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.661Z - Established a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.661Z - Closed a connection. Number of open connections: 2
+Time for 'nx/core/package-json:createNodes' 4.3134580000000255
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.662Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.662Z - Done responding to the client handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.662Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 0.
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 28.972375
+Time for '@nx/js/typescript:createNodes' 93.918
+Time for '@nx/webpack/plugin:createNodes' 178.06254200000006
+Time for 'total for sendMessageToDaemon()' 1.4986660000000143
+Time for 'deserialize daemon response' 0.037583000000040556
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.851Z - Time taken for 'build-project-configs' 184.520041ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.854Z - Time taken for '@nx/js/typescript:createDependencies' 5.481958999999961ms
+Time for 'build typescript dependencies' 6.590249999999969
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.868Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.868Z - [SYNC]: scheduling: ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.871Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.871Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.872Z - Time taken for 'total for creating and serializing project graph' 662.0584170000001ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.874Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.874Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 662. Response time: 3.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:35.970Z - [SYNC]: running scheduled generator @nx/js:typescript-sync
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:36.081Z - Established a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:36.081Z - Established a connection. Number of open connections: 4
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:36.082Z - Closed a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:36.082Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:36.082Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:36.087Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:36.087Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:36.087Z - Time taken for 'total for creating and serializing project graph' 4.615959000000089ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:36.091Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:36.091Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 5. Response time: 4.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:36.094Z - [SYNC]: @nx/js:typescript-sync changes: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:36.094Z - Time taken for 'run-sync-generator:@nx/js:typescript-sync' 123.80720899999994ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.332Z - [REQUEST]: Responding to the client. handleGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.332Z - Done responding to the client handleGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.332Z - Handled json message GLOB. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.335Z - [REQUEST]: Responding to the client. handleGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.335Z - Done responding to the client handleGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.335Z - Handled json message GLOB. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.545Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.547Z - [WATCHER]: 6 file(s) created or restored, 2 file(s) modified, 0 file(s) deleted
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.648Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.648Z - [REQUEST]: libs/example-lib/README.md,libs/example-lib/src/index.ts,libs/example-lib/tsconfig.lib.json,libs/example-lib/package.json,libs/example-lib/src/lib/example-lib.ts,libs/example-lib/tsconfig.json,pnpm-workspace.yaml,tsconfig.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.648Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.649Z - Time taken for 'hash changed files from watcher' 0.20816699999977573ms
+Time for 'nx/core/project-json:createNodes' 0.06574999999975262
+Time for 'nx/core/package-json:createNodes' 1.398457999999664
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.651Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.651Z - Done responding to the client handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.651Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 0.
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.6277079999999842
+Time for '@nx/webpack/plugin:createNodes' 2.61462500000016
+Time for 'total for sendMessageToDaemon()' 1.28558300000077
+Time for 'deserialize daemon response' 0.019417000000430562
+Time for '@nx/js/typescript:createNodes' 3.8029160000005504
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.657Z - Time taken for 'build-project-configs' 5.939958999999362ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.659Z - Time taken for '@nx/js/typescript:createDependencies' 3.1195830000006026ms
+Time for 'build typescript dependencies' 1.1311249999998836
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.666Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.666Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.666Z - [SYNC]: scheduling: ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.666Z - Time taken for 'total execution time for createProjectGraph()' 10.32287499999984ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.820Z - [WATCHER]: _tmp_56511_291a4416885ecd4cfa4e346dac208634 was deleted
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.820Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.866Z - [SYNC]: running scheduled generator @nx/js:typescript-sync
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.867Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.868Z - Recomputing project graph because of 0 updated and 1 deleted files.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.868Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.868Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.868Z - [REQUEST]: _tmp_56511_291a4416885ecd4cfa4e346dac208634
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.869Z - Time taken for 'hash changed files from watcher' 0.030082999999649473ms
+Time for 'nx/core/project-json:createNodes' 0.09420899999986432
+Time for '@nx/js/typescript:createNodes' 2.21416599999975
+Time for 'nx/core/package-json:createNodes' 2.322750000000269
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.872Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.872Z - Done responding to the client handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.872Z - Handled json message HASH_GLOB. Handling time: 1. Response time: 0.
+Time for '@nx/webpack/plugin:createNodes' 3.4569170000004306
+Time for 'total for sendMessageToDaemon()' 1.257499999999709
+Time for 'deserialize daemon response' 0.017832999999882304
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 3.1258749999997235
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.880Z - Time taken for 'build-project-configs' 7.182166999999936ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.882Z - Time taken for '@nx/js/typescript:createDependencies' 3.749749999999949ms
+Time for 'build typescript dependencies' 0.010000000000218279
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.888Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.889Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.889Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.889Z - [SYNC]: scheduling: ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.892Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.892Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.892Z - Time taken for 'total for creating and serializing project graph' 24.208209000000352ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.895Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.895Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 25. Response time: 3.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.898Z - [SYNC]: @nx/js:typescript-sync changes: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:40.898Z - Time taken for 'run-sync-generator:@nx/js:typescript-sync' 31.15845900000022ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:41.289Z - [SYNC]: running scheduled generator @nx/js:typescript-sync
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:41.290Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:41.290Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:41.292Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:41.292Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:41.293Z - Time taken for 'total for creating and serializing project graph' 2.3085000000000946ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:41.296Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:41.296Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 2. Response time: 4.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:41.299Z - [SYNC]: @nx/js:typescript-sync changes: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:41.299Z - Time taken for 'run-sync-generator:@nx/js:typescript-sync' 9.213166999999885ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:43.025Z - Closed a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:43.037Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:43.037Z - Closed a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:43.037Z - Closed a connection. Number of open connections: 0
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:43.037Z - [WATCHER]: Stopping the watcher for /Users/liestiguercha/Documents/nx-workspace-module-issue/org (sources)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:43.037Z - [WATCHER]: Stopping the watcher for /Users/liestiguercha/Documents/nx-workspace-module-issue/org (outputs)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:43:43.037Z - Server stopped because: "LOCK_FILES_CHANGED"
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:17.843Z - Started listening on: /private/var/folders/22/ddblgm993xj5bqqykxvdb6pc0000gn/T/063e778514f4a29bdbd3/d.sock
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:17.846Z - [WATCHER]: Subscribed to changes within: /Users/liestiguercha/Documents/nx-workspace-module-issue/org (native)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:17.851Z - Established a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:17.852Z - Established a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:17.852Z - Closed a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:17.853Z - [REQUEST]: Client Request for Project Graph Received
+Time for 'plugin worker 57516 code loading' 2.287374999999999
+Time for 'plugin worker 57512 code loading' 2.0427090000000003
+Time for 'plugin worker 57515 code loading' 2.91775
+Time for 'plugin worker 57514 code loading' 3.0809580000000008
+Time for 'plugin worker 57513 code loading' 2.2837080000000007
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:17.907Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:17.971Z - Time taken for 'Load Nx Plugin: /Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/plugins/package-json' 116.53866699999999ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:17.973Z - Time taken for 'Load Nx Plugin: /Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/plugins/project-json/build-nodes/project-json' 118.138542ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:17.988Z - Time taken for 'loadDefaultNxPlugins' 133.694667ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.183Z - Time taken for 'Load Nx Plugin: @nx/js/typescript' 329.601542ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.323Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.323Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.323Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.324Z - No files changed, but no in-memory cached project graph found. Recomputing it...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.326Z - Time taken for 'loadSpecifiedNxPlugins' 468.77245800000003ms
+Time for 'nx/core/project-json:createNodes' 0.09337499999998045
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.329Z - Established a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.330Z - Established a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.330Z - Closed a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.331Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.331Z - Done responding to the client handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.331Z - Handled json message HASH_GLOB. Handling time: 1. Response time: 0.
+Time for 'nx/core/package-json:createNodes' 4.41862500000002
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 29.763792000000024
+Time for '@nx/js/typescript:createNodes' 95.95108299999998
+Time for '@nx/webpack/plugin:createNodes' 197.10875
+Time for 'total for sendMessageToDaemon()' 1.2709169999999972
+Time for 'deserialize daemon response' 0.04574999999999818
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.543Z - Time taken for 'build-project-configs' 206.36962500000004ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.549Z - Time taken for '@nx/js/typescript:createDependencies' 8.608124999999973ms
+Time for 'build typescript dependencies' 94.39487499999996
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.649Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.650Z - [SYNC]: scheduling: ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.653Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.653Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.653Z - Time taken for 'total for creating and serializing project graph' 800.35275ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.657Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.657Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 800. Response time: 4.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.663Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.663Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.663Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 1. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.663Z - Time taken for 'preTasksExecution' 0.31245899999998983ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.665Z - [SYNC]: get sync generators changes on demand ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.665Z - [SYNC]: clearing scheduled run
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.665Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.667Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.667Z - [SYNC]: @nx/js:typescript-sync already scheduled or not cached, running it now
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.667Z - [SYNC]: running scheduled generator @nx/js:typescript-sync
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.776Z - Time taken for 'write cache' 2.355583000000024ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.776Z - Established a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.776Z - Established a connection. Number of open connections: 4
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.777Z - Closed a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.777Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.777Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.780Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.780Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.781Z - Time taken for 'total for creating and serializing project graph' 3.483791999999994ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.785Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.785Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 3. Response time: 5.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.827Z - Time taken for 'create-project-graph-async' 10.681541999999922ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.856Z - [SYNC]: @nx/js:typescript-sync changes: apps/example-app/tsconfig.app.json, apps/example-app/tsconfig.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.856Z - [REQUEST]: Responding to the client. handleGetSyncGeneratorChanges
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.856Z - Done responding to the client handleGetSyncGeneratorChanges
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.856Z - Handled json message GET_SYNC_GENERATOR_CHANGES. Handling time: 192. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:18.856Z - Time taken for 'run-sync-generator:@nx/js:typescript-sync' 188.275167ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.346Z - [SYNC]: flush sync generators changes ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.346Z - [SYNC]: get sync generators changes on demand ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.346Z - [SYNC]: @nx/js:typescript-sync not scheduled and has cached result, returning cached result
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.346Z - [REQUEST]: Responding to the client. handleFlushSyncGeneratorChangesToDisk
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.346Z - Done responding to the client handleFlushSyncGeneratorChangesToDisk
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.346Z - Handled json message CLEAR_CACHED_SYNC_GENERATOR_CHANGES. Handling time: 1. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.346Z - Time taken for 'flush sync generator changes to disk' 0.537916000000223ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.347Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.347Z - Recomputing project graph because of 2 updated and 0 deleted files.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.347Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.347Z - [REQUEST]: apps/example-app/tsconfig.app.json,apps/example-app/tsconfig.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.347Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.349Z - Time taken for 'hash changed files from watcher' 0.1262499999997999ms
+Time for 'nx/core/project-json:createNodes' 0.16791599999987739
+Time for 'nx/core/package-json:createNodes' 1.7019170000003214
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.351Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.352Z - Done responding to the client handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.352Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 1.
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 2.4892079999999623
+Time for '@nx/webpack/plugin:createNodes' 4.573917000000165
+Time for 'total for sendMessageToDaemon()' 1.6158340000001772
+Time for 'deserialize daemon response' 0.03650000000016007
+Time for '@nx/js/typescript:createNodes' 7.27212499999996
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.361Z - Time taken for 'build-project-configs' 9.821333000000322ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.363Z - Time taken for '@nx/js/typescript:createDependencies' 3.4123749999998836ms
+Time for 'build typescript dependencies' 0.9271250000001601
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.369Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.369Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.369Z - [SYNC]: scheduling: ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.371Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.371Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.372Z - Time taken for 'total for creating and serializing project graph' 24.55954200000042ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.375Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.375Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 24. Response time: 4.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.410Z - [WATCHER]: 0 file(s) created or restored, 2 file(s) modified, 0 file(s) deleted
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.410Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.413Z - Recomputing project graph because of 2 updated and 0 deleted files.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.413Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.413Z - [REQUEST]: apps/example-app/tsconfig.app.json,apps/example-app/tsconfig.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.413Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.415Z - Time taken for 'hash changed files from watcher' 0.1819580000001224ms
+Time for 'nx/core/project-json:createNodes' 0.07966700000042692
+Time for 'nx/core/package-json:createNodes' 0.9550420000000486
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.416Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.416Z - Done responding to the client handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.416Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 0.
+Time for '@nx/js/typescript:createNodes' 1.994249999999738
+Time for '@nx/webpack/plugin:createNodes' 2.015292000000045
+Time for 'total for sendMessageToDaemon()' 1.073667000000114
+Time for 'deserialize daemon response' 0.007583000000067841
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.5225000000000364
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.422Z - Time taken for 'build-project-configs' 4.77016599999979ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.426Z - Time taken for '@nx/js/typescript:createDependencies' 6.022541999999703ms
+Time for 'build typescript dependencies' 0.01008300000012241
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.433Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.433Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.433Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.433Z - [SYNC]: scheduling: ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.436Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 1.5895ms - processed 2 tasks (setup: 1.276667ms, parallel_planning: 309.959µs)
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "14265744804363998618" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "14265744804363998618" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "4230547045165384214" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "6025282380994670617"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "4230547045165384214" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "6025282380994670617"
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 1.696209ms - processed 2 plans (setup: 170.417µs, hashing: 1.524834ms, assembly: 519.709µs)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.444Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.444Z - Time taken for 'total execution time for createProjectGraph()' 12.12783300000001ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.446Z - Done responding to the client handleHashTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.446Z - Handled json message HASH_TASKS. Handling time: 31. Response time: 3.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.470Z - [SYNC]: running scheduled generator @nx/js:typescript-sync
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.471Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.471Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.474Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.474Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.475Z - Time taken for 'total for creating and serializing project graph' 2.9664170000000922ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.477Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.477Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 3. Response time: 3.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.484Z - [SYNC]: @nx/js:typescript-sync changes: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.484Z - Time taken for 'run-sync-generator:@nx/js:typescript-sync' 13.69641700000011ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.514Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.514Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:21.514Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 14. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:22.201Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:22.201Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:22.201Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 2. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:22.244Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:23.133Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:23.133Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:23.133Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 2. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:23.135Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:23.135Z - Done responding to the client handleRecordTaskRuns
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:23.135Z - Handled json message RECORD_TASK_RUNS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:23.136Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:23.136Z - Done responding to the client handleGetFlakyTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:23.136Z - Handled json message GET_FLAKY_TASKS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:23.182Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:26.427Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:26.427Z - Done responding to the client handleRunPostTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:26.427Z - Handled json message POST_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:26.427Z - Time taken for 'postTasksExecution' 0.06929099999979371ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:49:26.432Z - Closed a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:13.771Z - [WATCHER]: apps/example-app/package.json was modified
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:13.772Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:13.873Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:13.873Z - [REQUEST]: apps/example-app/package.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:13.873Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:13.875Z - Time taken for 'hash changed files from watcher' 0.18433299999742303ms
+Time for 'nx/core/project-json:createNodes' 0.32091700000455603
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:13.880Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:13.880Z - Done responding to the client handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:13.880Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 0.
+Time for 'nx/core/package-json:createNodes' 4.8255410000056145
+Time for '@nx/js/typescript:createNodes' 6.32508300000336
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 6.287500000005821
+Time for '@nx/webpack/plugin:createNodes' 8.914582999997947
+Time for 'total for sendMessageToDaemon()' 1.7549160000053234
+Time for 'deserialize daemon response' 0.022541000005730893
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:13.897Z - Time taken for 'build-project-configs' 18.160415999998804ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:13.901Z - Time taken for '@nx/js/typescript:createDependencies' 5.0356250000040745ms
+Time for 'build typescript dependencies' 1.250916999997571
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:13.910Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:13.911Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:13.911Z - [SYNC]: scheduling: ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:13.911Z - Time taken for 'total execution time for createProjectGraph()' 16.23241699999926ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:14.111Z - [SYNC]: running scheduled generator @nx/js:typescript-sync
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:14.113Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:14.113Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:14.115Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:14.115Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:14.115Z - Time taken for 'total for creating and serializing project graph' 2.2397080000009737ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:14.118Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:14.118Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 2. Response time: 3.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:14.128Z - [SYNC]: @nx/js:typescript-sync changes: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:14.128Z - Time taken for 'run-sync-generator:@nx/js:typescript-sync' 16.04804100000183ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:16.947Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.225Z - Established a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.225Z - Closed a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.225Z - Established a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.226Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.226Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.229Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.229Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.230Z - Time taken for 'total for creating and serializing project graph' 2.5456669999985024ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.232Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.232Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 3. Response time: 3.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.235Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.235Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.235Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.235Z - Time taken for 'preTasksExecution' 0.05612499999551801ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.237Z - [SYNC]: get sync generators changes on demand ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.237Z - [SYNC]: @nx/js:typescript-sync not scheduled and has cached result, returning cached result
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.237Z - [REQUEST]: Responding to the client. handleGetSyncGeneratorChanges
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.237Z - Done responding to the client handleGetSyncGeneratorChanges
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.237Z - Handled json message GET_SYNC_GENERATOR_CHANGES. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.268Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.270Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 1.401291ms - processed 2 tasks (setup: 1.183791ms, parallel_planning: 216.334µs)
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "14265744804363998618" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "4230547045165384214" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "6025282380994670617"
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 1.47875ms - processed 2 plans (setup: 171.333µs, hashing: 1.306666ms, assembly: 509.5µs)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.275Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.275Z - Time taken for 'write cache' 1.828958000005514ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.276Z - Done responding to the client handleHashTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.276Z - Handled json message HASH_TASKS. Handling time: 7. Response time: 1.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.314Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.314Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.314Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.318Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.318Z - Done responding to the client outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.318Z - Handled json message OUTPUTS_HASHES_MATCH. Handling time: 2. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.321Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.321Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:19.321Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 3. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:20.145Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:20.145Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:20.145Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 2. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:20.147Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:20.147Z - Done responding to the client handleRecordTaskRuns
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:20.147Z - Handled json message RECORD_TASK_RUNS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:20.147Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:20.147Z - Done responding to the client handleGetFlakyTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:20.147Z - Handled json message GET_FLAKY_TASKS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:20.195Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:23.457Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:23.457Z - Done responding to the client handleRunPostTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:23.457Z - Handled json message POST_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:23.457Z - Time taken for 'postTasksExecution' 0.056292000008397736ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:50:23.461Z - Closed a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.386Z - Established a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.386Z - Closed a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.386Z - Established a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.387Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.387Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.389Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.389Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.390Z - Time taken for 'total for creating and serializing project graph' 2.090874999994412ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.392Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.393Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 2. Response time: 4.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.395Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.395Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.395Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.396Z - Time taken for 'preTasksExecution' 0.05866700000478886ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.397Z - [SYNC]: get sync generators changes on demand ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.397Z - [SYNC]: @nx/js:typescript-sync not scheduled and has cached result, returning cached result
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.397Z - [REQUEST]: Responding to the client. handleGetSyncGeneratorChanges
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.397Z - Done responding to the client handleGetSyncGeneratorChanges
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.397Z - Handled json message GET_SYNC_GENERATOR_CHANGES. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.428Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.431Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 1.578958ms - processed 3 tasks (setup: 1.280458ms, parallel_planning: 296.75µs)
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 2.3545ms - processed 3 plans (setup: 222.208µs, hashing: 2.131542ms, assembly: 873.667µs)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.436Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.436Z - Time taken for 'write cache' 3.5404580000031274ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.436Z - Done responding to the client handleHashTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.436Z - Handled json message HASH_TASKS. Handling time: 8. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.479Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.479Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.479Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.484Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.484Z - Done responding to the client outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.484Z - Handled json message OUTPUTS_HASHES_MATCH. Handling time: 3. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.487Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.487Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.487Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 3. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.490Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.490Z - Done responding to the client outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.490Z - Handled json message OUTPUTS_HASHES_MATCH. Handling time: 1. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.492Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.492Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.492Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 1. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.664Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.664Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.664Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.666Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.666Z - Done responding to the client handleRecordTaskRuns
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.666Z - Handled json message RECORD_TASK_RUNS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.667Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.667Z - Done responding to the client handleGetFlakyTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.667Z - Handled json message GET_FLAKY_TASKS. Handling time: 1. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:07.718Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:10.990Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:10.991Z - Done responding to the client handleRunPostTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:10.991Z - Handled json message POST_TASKS_EXECUTION. Handling time: 0. Response time: 1.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:10.991Z - Time taken for 'postTasksExecution' 0.07691600000543986ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:10.995Z - Closed a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.005Z - Established a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.005Z - Closed a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.006Z - Established a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.006Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.007Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.008Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.008Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.009Z - Time taken for 'total for creating and serializing project graph' 2.0193750000034925ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.016Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.016Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 2. Response time: 8.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.019Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.019Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.019Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.019Z - Time taken for 'preTasksExecution' 0.08462500000314321ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.021Z - [SYNC]: get sync generators changes on demand ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.021Z - [SYNC]: @nx/js:typescript-sync not scheduled and has cached result, returning cached result
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.021Z - [REQUEST]: Responding to the client. handleGetSyncGeneratorChanges
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.021Z - Done responding to the client handleGetSyncGeneratorChanges
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.021Z - Handled json message GET_SYNC_GENERATOR_CHANGES. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.057Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.060Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 1.941417ms - processed 5 tasks (setup: 1.259375ms, parallel_planning: 679.791µs)
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 4.096459ms - processed 5 plans (setup: 278.834µs, hashing: 3.816708ms, assembly: 1.785583ms)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.069Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.069Z - Time taken for 'write cache' 2.7532090000022436ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.070Z - Done responding to the client handleHashTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.070Z - Handled json message HASH_TASKS. Handling time: 12. Response time: 1.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.124Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.124Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.124Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.128Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.128Z - Done responding to the client outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.128Z - Handled json message OUTPUTS_HASHES_MATCH. Handling time: 2. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.130Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.130Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.130Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 2. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.134Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.134Z - Done responding to the client outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.134Z - Handled json message OUTPUTS_HASHES_MATCH. Handling time: 3. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.135Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.136Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.136Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 1. Response time: 1.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.137Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.137Z - Done responding to the client outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.137Z - Handled json message OUTPUTS_HASHES_MATCH. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.143Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.143Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.143Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.285Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.285Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.285Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 3. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.287Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.287Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.287Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.288Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.288Z - Done responding to the client handleRecordTaskRuns
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.288Z - Handled json message RECORD_TASK_RUNS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.288Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.288Z - Done responding to the client handleGetFlakyTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:23.288Z - Handled json message GET_FLAKY_TASKS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:26.607Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:26.607Z - Done responding to the client handleRunPostTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:26.607Z - Handled json message POST_TASKS_EXECUTION. Handling time: 1. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:26.607Z - Time taken for 'postTasksExecution' 0.05633300000044983ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:51:26.610Z - Closed a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.108Z - [WATCHER]: packages/.gitkeep was deleted
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.108Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.211Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.211Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.211Z - [REQUEST]: packages/.gitkeep
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.213Z - Time taken for 'hash changed files from watcher' 0.08204099998692982ms
+Time for 'nx/core/project-json:createNodes' 0.2183750000258442
+Time for 'nx/core/package-json:createNodes' 3.5231670000066515
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.218Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.218Z - Done responding to the client handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.218Z - Handled json message HASH_GLOB. Handling time: 1. Response time: 0.
+Time for '@nx/webpack/plugin:createNodes' 4.401041000004625
+Time for 'total for sendMessageToDaemon()' 0.9197909999929834
+Time for 'deserialize daemon response' 0.008374999975785613
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 3.9000830000150017
+Time for '@nx/js/typescript:createNodes' 6.209000000002561
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.227Z - Time taken for 'build-project-configs' 10.92833399999654ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.231Z - Time taken for '@nx/js/typescript:createDependencies' 5.7780409999832045ms
+Time for 'build typescript dependencies' 0.015165999997407198
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.236Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.236Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.236Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.236Z - [SYNC]: scheduling: ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.236Z - Time taken for 'total execution time for createProjectGraph()' 11.957290999998804ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.338Z - [SYNC]: running scheduled generator @nx/js:typescript-sync
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.341Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.341Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.345Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.345Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.345Z - Time taken for 'total for creating and serializing project graph' 3.8180839999986347ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.349Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.349Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 4. Response time: 4.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.355Z - [SYNC]: @nx/js:typescript-sync changes: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:15.355Z - Time taken for 'run-sync-generator:@nx/js:typescript-sync' 17.271791000006488ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.310Z - [WATCHER]: pnpm-workspace.yaml was modified
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.310Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.411Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.412Z - [REQUEST]: pnpm-workspace.yaml
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.412Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.413Z - Time taken for 'hash changed files from watcher' 0.05579100002069026ms
+Time for 'nx/core/project-json:createNodes' 0.052500000019790605
+Time for 'nx/core/package-json:createNodes' 0.8780829999886919
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.414Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.414Z - Done responding to the client handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.414Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 0.
+Time for '@nx/webpack/plugin:createNodes' 1.8019590000039898
+Time for 'total for sendMessageToDaemon()' 0.625958000018727
+Time for 'deserialize daemon response' 0.008667000016430393
+Time for '@nx/js/typescript:createNodes' 2.062292000016896
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.684291999990819
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.420Z - Time taken for 'build-project-configs' 4.945707999984734ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.422Z - Time taken for '@nx/js/typescript:createDependencies' 3.549083999998402ms
+Time for 'build typescript dependencies' 0.006374999997206032
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.428Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.428Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.428Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.428Z - [SYNC]: scheduling: ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.428Z - Time taken for 'total execution time for createProjectGraph()' 9.383625000016764ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.628Z - [SYNC]: running scheduled generator @nx/js:typescript-sync
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.629Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.629Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.632Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.632Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.633Z - Time taken for 'total for creating and serializing project graph' 2.7318749999976717ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.643Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.643Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 3. Response time: 11.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.647Z - [SYNC]: @nx/js:typescript-sync changes: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:18.647Z - Time taken for 'run-sync-generator:@nx/js:typescript-sync' 18.42470800000592ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:52:50.589Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:02.341Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:02.341Z - Closed a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:02.341Z - Closed a connection. Number of open connections: 0
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:02.343Z - [WATCHER]: Stopping the watcher for /Users/liestiguercha/Documents/nx-workspace-module-issue/org (sources)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:02.346Z - [WATCHER]: Stopping the watcher for /Users/liestiguercha/Documents/nx-workspace-module-issue/org (outputs)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:02.354Z - Server stopped because: "NX_VERSION_CHANGED"
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.226Z - Started listening on: /private/var/folders/22/ddblgm993xj5bqqykxvdb6pc0000gn/T/063e778514f4a29bdbd3/d.sock
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.230Z - [WATCHER]: Subscribed to changes within: /Users/liestiguercha/Documents/nx-workspace-module-issue/org (native)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.236Z - Established a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.236Z - Established a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.237Z - Closed a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.237Z - [REQUEST]: Client Request for Project Graph Received
+Time for 'plugin worker 58116 code loading' 1.9290839999999996
+Time for 'plugin worker 58117 code loading' 2.7083749999999984
+Time for 'plugin worker 58115 code loading' 2.377582999999998
+Time for 'plugin worker 58113 code loading' 2.5053330000000003
+Time for 'plugin worker 58114 code loading' 2.599875000000001
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.287Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.350Z - Time taken for 'Load Nx Plugin: /Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/plugins/project-json/build-nodes/project-json' 110.85470799999999ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.351Z - Time taken for 'Load Nx Plugin: /Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/plugins/package-json' 112.51308299999998ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.374Z - Time taken for 'loadDefaultNxPlugins' 135.672458ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.565Z - Time taken for 'Load Nx Plugin: @nx/js/typescript' 327.035084ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.697Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.697Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.697Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.698Z - No files changed, but no in-memory cached project graph found. Recomputing it...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.701Z - Time taken for 'loadSpecifiedNxPlugins' 458.54254199999997ms
+Time for 'nx/core/project-json:createNodes' 0.11037499999997635
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.704Z - Established a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.704Z - Closed a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.704Z - Established a connection. Number of open connections: 2
+Time for 'nx/core/package-json:createNodes' 3.8285000000000196
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.705Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.705Z - Done responding to the client handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.705Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 0.
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 29.592083000000002
+Time for '@nx/js/typescript:createNodes' 90.51991699999996
+Time for '@nx/webpack/plugin:createNodes' 160.25345799999997
+Time for 'total for sendMessageToDaemon()' 1.093417000000045
+Time for 'deserialize daemon response' 0.03645900000003621
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.876Z - Time taken for 'build-project-configs' 166.113333ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.880Z - Time taken for '@nx/js/typescript:createDependencies' 5.363917000000015ms
+Time for 'build typescript dependencies' 0.06795799999997598
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.887Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.887Z - [SYNC]: scheduling: ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.890Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.890Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.890Z - Time taken for 'total for creating and serializing project graph' 652.75325ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.893Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.893Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 653. Response time: 3.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.897Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.897Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.897Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 0. Response time: 1.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.897Z - Time taken for 'preTasksExecution' 0.17395799999997053ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.898Z - [SYNC]: get sync generators changes on demand ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.898Z - [SYNC]: clearing scheduled run
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.899Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.901Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.901Z - [SYNC]: @nx/js:typescript-sync already scheduled or not cached, running it now
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:26.901Z - [SYNC]: running scheduled generator @nx/js:typescript-sync
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.008Z - Time taken for 'write cache' 2.2880830000000287ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.008Z - Established a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.008Z - Established a connection. Number of open connections: 4
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.009Z - Closed a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.009Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.009Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.012Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.012Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.013Z - Time taken for 'total for creating and serializing project graph' 3.2605419999999867ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.018Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.018Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 3. Response time: 6.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.031Z - [SYNC]: @nx/js:typescript-sync changes: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.031Z - [REQUEST]: Responding to the client. handleGetSyncGeneratorChanges
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.031Z - Done responding to the client handleGetSyncGeneratorChanges
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.031Z - Handled json message GET_SYNC_GENERATOR_CHANGES. Handling time: 133. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.032Z - Time taken for 'run-sync-generator:@nx/js:typescript-sync' 130.20279199999993ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.062Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.064Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 1.286208ms - processed 2 tasks (setup: 1.070791ms, parallel_planning: 213.458µs)
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "14265744804363998618" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "14265744804363998618" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "4230547045165384214" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "6025282380994670617"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "4230547045165384214" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "6025282380994670617"
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 1.456458ms - processed 2 plans (setup: 167.5µs, hashing: 1.288ms, assembly: 483.209µs)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.070Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.070Z - Time taken for 'write cache' 2.1899159999999256ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.070Z - Done responding to the client handleHashTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.070Z - Handled json message HASH_TASKS. Handling time: 8. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.138Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.138Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.138Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 30. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.909Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.909Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.909Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 3. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:27.951Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:28.775Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:28.775Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:28.775Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 1. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:28.778Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:28.778Z - Done responding to the client handleRecordTaskRuns
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:28.778Z - Handled json message RECORD_TASK_RUNS. Handling time: 1. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:28.778Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:28.778Z - Done responding to the client handleGetFlakyTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:28.778Z - Handled json message GET_FLAKY_TASKS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:28.825Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:30.508Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:30.508Z - Done responding to the client handleRunPostTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:30.508Z - Handled json message POST_TASKS_EXECUTION. Handling time: 1. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:30.508Z - Time taken for 'postTasksExecution' 0.082166999999572ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:53:30.512Z - Closed a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.416Z - [WATCHER]: tsconfig.base.json was modified
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.416Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.518Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.518Z - [REQUEST]: tsconfig.base.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.518Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.520Z - Time taken for 'hash changed files from watcher' 0.08191599999554455ms
+Time for 'nx/core/project-json:createNodes' 0.33304200001293793
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.523Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.523Z - Done responding to the client handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.523Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 0.
+Time for '@nx/webpack/plugin:createNodes' 4.1560000000172295
+Time for 'total for sendMessageToDaemon()' 0.7435420000110753
+Time for 'deserialize daemon response' 0.009083999990252778
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 3.528707999998005
+Time for 'nx/core/package-json:createNodes' 4.138959000003524
+Time for '@nx/js/typescript:createNodes' 13.522750000003725
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.537Z - Time taken for 'build-project-configs' 14.754833000013605ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.539Z - Time taken for '@nx/js/typescript:createDependencies' 3.7161250000062864ms
+Time for 'build typescript dependencies' 0.01591700001154095
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.545Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.545Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.545Z - [SYNC]: scheduling: ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.545Z - Time taken for 'total execution time for createProjectGraph()' 10.138666999991983ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.646Z - [SYNC]: running scheduled generator @nx/js:typescript-sync
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.648Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.648Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.651Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.651Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.651Z - Time taken for 'total for creating and serializing project graph' 2.68687500001397ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.654Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.654Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 3. Response time: 3.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.658Z - [SYNC]: @nx/js:typescript-sync changes: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:55:52.658Z - Time taken for 'run-sync-generator:@nx/js:typescript-sync' 11.64191700000083ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.069Z - Established a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.070Z - Established a connection. Number of open connections: 4
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.070Z - Closed a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.073Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.074Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.077Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.077Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.077Z - Time taken for 'total for creating and serializing project graph' 3.4670829999959096ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.080Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.080Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 4. Response time: 3.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.083Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.083Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.083Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 1. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.083Z - Time taken for 'preTasksExecution' 0.12558299998636357ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.084Z - [SYNC]: get sync generators changes on demand ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.084Z - [SYNC]: @nx/js:typescript-sync not scheduled and has cached result, returning cached result
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.084Z - [REQUEST]: Responding to the client. handleGetSyncGeneratorChanges
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.085Z - Done responding to the client handleGetSyncGeneratorChanges
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.085Z - Handled json message GET_SYNC_GENERATOR_CHANGES. Handling time: 0. Response time: 1.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.121Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.123Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 1.320041ms - processed 2 tasks (setup: 1.097666ms, parallel_planning: 220.875µs)
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "14265744804363998618" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "4230547045165384214" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "6025282380994670617"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="tsconfig.base.json"}: Adding "13041354870596202676" ("tsconfig.base.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="tsconfig.base.json"}: Hash Value: "17661076944952723320"
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 2.2545ms - processed 2 plans (setup: 174.375µs, hashing: 2.07925ms, assembly: 500.833µs)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.129Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.129Z - Time taken for 'write cache' 2.0216659999859985ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.130Z - Done responding to the client handleHashTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.130Z - Handled json message HASH_TASKS. Handling time: 8. Response time: 1.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.180Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.181Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.181Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 3. Response time: 1.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.475Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.475Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.475Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 2. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:17.530Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:18.311Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:18.311Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:18.312Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 1. Response time: 1.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:18.314Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:18.314Z - Done responding to the client handleRecordTaskRuns
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:18.314Z - Handled json message RECORD_TASK_RUNS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:18.314Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:18.314Z - Done responding to the client handleGetFlakyTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:18.314Z - Handled json message GET_FLAKY_TASKS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:18.366Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:20.020Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:20.020Z - Done responding to the client handleRunPostTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:20.020Z - Handled json message POST_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:20.020Z - Time taken for 'postTasksExecution' 0.06016700001782738ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:20.024Z - Closed a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.166Z - [WATCHER]: apps/example-app/package.json was modified
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.166Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.268Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.268Z - [REQUEST]: apps/example-app/package.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.268Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.269Z - Time taken for 'hash changed files from watcher' 0.07850000000325963ms
+Time for 'nx/core/project-json:createNodes' 0.26545800000894815
+Time for 'nx/core/package-json:createNodes' 6.351583000010578
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.277Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.278Z - Done responding to the client handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.278Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 1.
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 8.940624999988358
+Time for '@nx/js/typescript:createNodes' 11.027457999996841
+Time for '@nx/webpack/plugin:createNodes' 11.646082999999635
+Time for 'total for sendMessageToDaemon()' 2.292249999998603
+Time for 'deserialize daemon response' 0.022417000000132248
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.289Z - Time taken for 'build-project-configs' 16.59591599999112ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.292Z - Time taken for '@nx/js/typescript:createDependencies' 4.455332999990787ms
+Time for 'build typescript dependencies' 3.545291999995243
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.301Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.301Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.301Z - [SYNC]: scheduling: ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.301Z - Time taken for 'total execution time for createProjectGraph()' 14.094875000009779ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.403Z - [SYNC]: running scheduled generator @nx/js:typescript-sync
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.405Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.405Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.408Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.409Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.409Z - Time taken for 'total for creating and serializing project graph' 3.9620839999988675ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.416Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.416Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 4. Response time: 7.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.420Z - [SYNC]: @nx/js:typescript-sync changes: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:53.420Z - Time taken for 'run-sync-generator:@nx/js:typescript-sync' 16.93137500001467ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:54.937Z - [WATCHER]: _tmp_58404_b4af4c4ea6d157c626e18e1f29fe7838 was deleted
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:54.938Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.038Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.038Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.038Z - [REQUEST]: _tmp_58404_b4af4c4ea6d157c626e18e1f29fe7838
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.041Z - Time taken for 'hash changed files from watcher' 0.06329099999857135ms
+Time for 'nx/core/project-json:createNodes' 0.1240410000027623
+Time for 'nx/core/package-json:createNodes' 1.2717500000144355
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 2.199416999996174
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.045Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.045Z - Done responding to the client handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.045Z - Handled json message HASH_GLOB. Handling time: 1. Response time: 0.
+Time for '@nx/js/typescript:createNodes' 4.82670799997868
+Time for '@nx/webpack/plugin:createNodes' 7.214500000001863
+Time for 'total for sendMessageToDaemon()' 1.8550840000098106
+Time for 'deserialize daemon response' 0.020791999995708466
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.056Z - Time taken for 'build-project-configs' 12.807666999986395ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.058Z - Time taken for '@nx/js/typescript:createDependencies' 3.618791999993846ms
+Time for 'build typescript dependencies' 0.008166000014171004
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.063Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.063Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.063Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.063Z - [SYNC]: scheduling: ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.063Z - Time taken for 'total execution time for createProjectGraph()' 9.278250000003027ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.264Z - [SYNC]: running scheduled generator @nx/js:typescript-sync
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.265Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.265Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.268Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.268Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.269Z - Time taken for 'total for creating and serializing project graph' 3.546875ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.272Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.272Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 3. Response time: 4.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.275Z - [SYNC]: @nx/js:typescript-sync changes: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:56:55.275Z - Time taken for 'run-sync-generator:@nx/js:typescript-sync' 10.640875000011874ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:04.479Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:04.479Z - Closed a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:04.479Z - Closed a connection. Number of open connections: 0
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:04.479Z - [WATCHER]: Stopping the watcher for /Users/liestiguercha/Documents/nx-workspace-module-issue/org (sources)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:04.480Z - [WATCHER]: Stopping the watcher for /Users/liestiguercha/Documents/nx-workspace-module-issue/org (outputs)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:04.481Z - Server stopped because: "LOCK_FILES_CHANGED"
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.025Z - Started listening on: /private/var/folders/22/ddblgm993xj5bqqykxvdb6pc0000gn/T/063e778514f4a29bdbd3/d.sock
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.026Z - [WATCHER]: Subscribed to changes within: /Users/liestiguercha/Documents/nx-workspace-module-issue/org (native)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.035Z - Established a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.036Z - Established a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.036Z - Closed a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.037Z - [REQUEST]: Client Request for Project Graph Received
+Time for 'plugin worker 58448 code loading' 4.342958999999999
+Time for 'plugin worker 58450 code loading' 4.477500000000001
+Time for 'plugin worker 58447 code loading' 5.823500000000001
+Time for 'plugin worker 58446 code loading' 5.286415999999999
+Time for 'plugin worker 58449 code loading' 5.533750000000001
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.089Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.160Z - Time taken for 'Load Nx Plugin: /Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/plugins/project-json/build-nodes/project-json' 121.92733399999999ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.161Z - Time taken for 'Load Nx Plugin: /Users/liestiguercha/Documents/nx-workspace-module-issue/org/node_modules/.pnpm/nx@22.0.2_@swc-node+register@1.9.2_@swc+core@1.5.29_@swc+helpers@0.5.17__@swc+types@0.1_abfd5ce0eef9959838860cb452295f76/node_modules/nx/src/plugins/package-json' 122.82158400000002ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.177Z - Time taken for 'loadDefaultNxPlugins' 139.11350000000002ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.351Z - Time taken for 'Load Nx Plugin: @nx/js/typescript' 313.706708ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.491Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.491Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.491Z - [REQUEST]: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.492Z - No files changed, but no in-memory cached project graph found. Recomputing it...
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.494Z - Time taken for 'loadSpecifiedNxPlugins' 453.978916ms
+Time for 'nx/core/project-json:createNodes' 0.10712499999999636
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.497Z - Established a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.498Z - Closed a connection. Number of open connections: 1
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.498Z - Established a connection. Number of open connections: 2
+Time for 'nx/core/package-json:createNodes' 3.8919160000000375
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.499Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.499Z - Done responding to the client handleHashGlob
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.499Z - Handled json message HASH_GLOB. Handling time: 1. Response time: 0.
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 28.822000000000003
+Time for '@nx/js/typescript:createNodes' 91.35754200000002
+Time for '@nx/webpack/plugin:createNodes' 160.59416699999997
+Time for 'total for sendMessageToDaemon()' 1.1427909999999883
+Time for 'deserialize daemon response' 0.03537499999998772
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.670Z - Time taken for 'build-project-configs' 166.77945799999998ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.677Z - Time taken for '@nx/js/typescript:createDependencies' 8.034332999999947ms
+Time for 'build typescript dependencies' 0.06675000000007003
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.681Z - [SYNC]: collect registered sync generators
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.681Z - [SYNC]: scheduling: ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.683Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.683Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.683Z - Time taken for 'total for creating and serializing project graph' 646.163167ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.686Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.686Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 646. Response time: 3.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.690Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.690Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.690Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.690Z - Time taken for 'preTasksExecution' 0.20687499999996817ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.691Z - [SYNC]: get sync generators changes on demand ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.691Z - [SYNC]: clearing scheduled run
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.691Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.693Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.693Z - [SYNC]: @nx/js:typescript-sync already scheduled or not cached, running it now
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.693Z - [SYNC]: running scheduled generator @nx/js:typescript-sync
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.791Z - Time taken for 'write cache' 1.7810419999999567ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.791Z - Established a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.791Z - Established a connection. Number of open connections: 4
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.791Z - Closed a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.792Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.792Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.795Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.795Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.795Z - Time taken for 'total for creating and serializing project graph' 3.2032910000000356ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.800Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.800Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 3. Response time: 5.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.810Z - [SYNC]: @nx/js:typescript-sync changes: 
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.810Z - [REQUEST]: Responding to the client. handleGetSyncGeneratorChanges
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.810Z - Done responding to the client handleGetSyncGeneratorChanges
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.810Z - Handled json message GET_SYNC_GENERATOR_CHANGES. Handling time: 119. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.810Z - Time taken for 'run-sync-generator:@nx/js:typescript-sync' 116.28395799999998ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.852Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.854Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 1.372917ms - processed 2 tasks (setup: 1.166833ms, parallel_planning: 204.458µs)
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "14265744804363998618" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "4230547045165384214" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "6025282380994670617"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "14265744804363998618" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "4230547045165384214" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "6025282380994670617"
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 1.364583ms - processed 2 plans (setup: 172.333µs, hashing: 1.191375ms, assembly: 480.875µs)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.861Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.861Z - Time taken for 'write cache' 2.5914169999999785ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.861Z - Done responding to the client handleHashTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.861Z - Handled json message HASH_TASKS. Handling time: 8. Response time: 1.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.964Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.964Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:10.964Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 21. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:11.607Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:11.607Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:11.607Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 4. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:11.661Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:12.543Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:12.543Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:12.543Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 3. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:12.545Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:12.545Z - Done responding to the client handleRecordTaskRuns
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:12.545Z - Handled json message RECORD_TASK_RUNS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:12.546Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:12.546Z - Done responding to the client handleGetFlakyTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:12.546Z - Handled json message GET_FLAKY_TASKS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:12.592Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:15.822Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:15.822Z - Done responding to the client handleRunPostTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:15.822Z - Handled json message POST_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:15.822Z - Time taken for 'postTasksExecution' 0.0724579999996422ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:15.827Z - Closed a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:22.434Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.686Z - Established a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.686Z - Closed a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.686Z - Established a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.687Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.687Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.689Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.689Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.690Z - Time taken for 'total for creating and serializing project graph' 2.021167000000787ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.692Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.692Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 2. Response time: 3.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.695Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.695Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.695Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.695Z - Time taken for 'preTasksExecution' 0.09604199999921548ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.697Z - [SYNC]: get sync generators changes on demand ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.697Z - [SYNC]: @nx/js:typescript-sync not scheduled and has cached result, returning cached result
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.697Z - [REQUEST]: Responding to the client. handleGetSyncGeneratorChanges
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.697Z - Done responding to the client handleGetSyncGeneratorChanges
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.697Z - Handled json message GET_SYNC_GENERATOR_CHANGES. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.734Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.737Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 1.403667ms - processed 2 tasks (setup: 1.195125ms, parallel_planning: 207.083µs)
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 1.3825ms - processed 2 plans (setup: 169.25µs, hashing: 1.212334ms, assembly: 459.334µs)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.740Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.741Z - Time taken for 'write cache' 2.644457999998849ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.741Z - Done responding to the client handleHashTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.741Z - Handled json message HASH_TASKS. Handling time: 6. Response time: 1.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.785Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.785Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.785Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.790Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.790Z - Done responding to the client outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.790Z - Handled json message OUTPUTS_HASHES_MATCH. Handling time: 3. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.792Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.792Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.792Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 1. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.794Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.794Z - Done responding to the client outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.794Z - Handled json message OUTPUTS_HASHES_MATCH. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.796Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.796Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.796Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 1. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.798Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.798Z - Done responding to the client handleRecordTaskRuns
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.798Z - Handled json message RECORD_TASK_RUNS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.798Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.798Z - Done responding to the client handleGetFlakyTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.798Z - Handled json message GET_FLAKY_TASKS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:24.857Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:28.104Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:28.104Z - Done responding to the client handleRunPostTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:28.104Z - Handled json message POST_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:28.104Z - Time taken for 'postTasksExecution' 0.061583999999129446ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:28.108Z - Closed a connection. Number of open connections: 2
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.646Z - Established a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.646Z - Established a connection. Number of open connections: 4
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.646Z - Closed a connection. Number of open connections: 3
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.647Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.647Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.660Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.661Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.661Z - Time taken for 'total for creating and serializing project graph' 13.94537499999933ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.666Z - Done responding to the client project-graph
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.666Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 14. Response time: 5.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.669Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.669Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.669Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.669Z - Time taken for 'preTasksExecution' 0.07891599999857135ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.672Z - [SYNC]: get sync generators changes on demand ["@nx/js:typescript-sync"]
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.672Z - [SYNC]: @nx/js:typescript-sync not scheduled and has cached result, returning cached result
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.672Z - [REQUEST]: Responding to the client. handleGetSyncGeneratorChanges
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.672Z - Done responding to the client handleGetSyncGeneratorChanges
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.672Z - Handled json message GET_SYNC_GENERATOR_CHANGES. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.703Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.705Z - Wrote project graph cache to /Users/liestiguercha/Documents/nx-workspace-module-issue/org/.nx/workspace-data/project-graph.json
+DEBUG nx::native::tasks::hash_planner: get_plans_internal COMPLETED in 1.616916ms - processed 5 tasks (setup: 1.265125ms, parallel_planning: 350.334µs)
+DEBUG nx::native::tasks::task_hasher: hash_plans COMPLETED in 4.918917ms - processed 5 plans (setup: 305.042µs, hashing: 4.613125ms, assembly: 1.887834ms)
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.715Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.715Z - Time taken for 'write cache' 2.2602919999990263ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.716Z - Done responding to the client handleHashTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.716Z - Handled json message HASH_TASKS. Handling time: 11. Response time: 2.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.759Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.759Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.759Z - Handled json message GET_ESTIMATED_TASK_TIMINGS. Handling time: 1. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.762Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.762Z - Done responding to the client outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.762Z - Handled json message OUTPUTS_HASHES_MATCH. Handling time: 2. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.766Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.766Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.766Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 3. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.770Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.770Z - Done responding to the client outputsHashesMatch
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.770Z - Handled json message OUTPUTS_HASHES_MATCH. Handling time: 3. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.773Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.773Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.773Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 3. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.944Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.944Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.944Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 3. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.959Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.959Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.959Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.961Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.961Z - Done responding to the client recordOutputsHash
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.961Z - Handled json message RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.962Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.962Z - Done responding to the client handleRecordTaskRuns
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.962Z - Handled json message RECORD_TASK_RUNS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.962Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.962Z - Done responding to the client handleGetFlakyTasks
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.962Z - Handled json message GET_FLAKY_TASKS. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:36.984Z - [WATCHER]: Processing file changes in outputs
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:40.276Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:40.276Z - Done responding to the client handleRunPostTasksExecution
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:40.276Z - Handled json message POST_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:40.276Z - Time taken for 'postTasksExecution' 0.095208000002458ms
+[NX v22.0.2 Daemon Server] - 2025-11-06T19:57:40.281Z - Closed a connection. Number of open connections: 2

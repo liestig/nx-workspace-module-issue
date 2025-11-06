@@ -1,0 +1,4 @@
+> nx run @org/example-app:prune-lockfile
+
+Pruning lockfile...
+Lockfile pruned: /Users/liestiguercha/Documents/nx-workspace-module-issue/org/apps/example-app/dist/pnpm-lock.yaml
